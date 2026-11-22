@@ -56,7 +56,7 @@ window.ALIDADE = {
       duration: { fr: "Plusieurs séances", en: "Several sessions" },
       liens: [
         { titre: { fr: "Image & intelligence", en: "Image & intelligence" },
-          href: "ressources/imagerie/IMAGE-intelligence.html",
+          href: "ressources/imagerie/Image-Intelligence.html",
           status: "publie", type: { fr: "Cours", en: "Course" } },
         { titre: { fr: "Image & application", en: "Image & application" },
           href: "ressources/imagerie/IMAGE-application.html",
