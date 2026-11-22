@@ -13,6 +13,9 @@
 
    PAGE D'ESCALE — un clic sur une étoile ouvre escale.html#<id>,
    la fiche de la ressource. Champs facultatifs pour la remplir :
+   court     : code d'adresse courte, par exemple "img" : la fiche
+               affiche markoneko.github.io/alidade/img, avec copie et
+               QR code. Le dossier img/ du dépôt fait la redirection.
    autonomie : "autoportant", "accompagne" ou "mixte"
    credits   : { fr: "…", en: "…" }  (retours à la ligne : \n)
    liens     : plusieurs ressources du même type, par exemple :
@@ -47,7 +50,7 @@ window.ALIDADE = {
   resources: [
     /* ---------- ARCHIPEL ACADÉMIQUE : 4 ensembles ---------- */
 
-    { id: "imagerie-teledetection", arch: "academique", status: "publie", langs: ["fr"],
+    { id: "imagerie-teledetection", court: "img", arch: "academique", status: "publie", langs: ["fr"],
       href: "ressources/imagerie/Image-Intelligence.html",
       title: { fr: "Enseignement d'imagerie et de télédétection", en: "Imaging and remote sensing courses" },
       short: { fr: "Imagerie et télédétection", en: "Imaging & remote sensing" },
@@ -63,7 +66,7 @@ window.ALIDADE = {
           status: "chantier", type: { fr: "Cours", en: "Course" } }
       ] },
 
-    { id: "cartographie-sig", arch: "academique", status: "publie", langs: ["en"],
+    { id: "cartographie-sig", court: "sig", arch: "academique", status: "publie", langs: ["en"],
       href: "ressources/cartographie-sig/Cartography-basics.html",
       title: { fr: "Cartographie et SIG", en: "Cartography and GIS" },
       short: { fr: "Cartographie et SIG", en: "Cartography & GIS" },
@@ -85,7 +88,7 @@ window.ALIDADE = {
           status: "publie", type: { fr: "Cours", en: "Course" } }
       ] },
 
-    { id: "pedagogie-ia", arch: "academique", status: "publie", langs: ["fr"],
+    { id: "pedagogie-ia", court: "ia", arch: "academique", status: "publie", langs: ["fr"],
       href: "https://dfi.ensg.eu/BoussoleIA/",
       title: { fr: "Ressources pédagogiques et IA", en: "Teaching resources and AI" },
       short: { fr: "Pédagogie et IA", en: "Teaching & AI" },
@@ -100,7 +103,7 @@ window.ALIDADE = {
           status: "publie", duree: { fr: "10 min", en: "10 min" }, type: { fr: "Outil", en: "Tool" } }
       ] },
 
-    { id: "approche-competences", arch: "academique", status: "chantier", langs: ["fr"], cote: "bas",
+    { id: "approche-competences", court: "apc", arch: "academique", status: "chantier", langs: ["fr"], cote: "bas",
       href: "ressources/canopee/index.html",
       title: { fr: "Approche par compétences", en: "Competency-based approach" },
       short: { fr: "Approche par compétences", en: "Competency-based approach" },
