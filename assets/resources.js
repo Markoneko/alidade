@@ -45,7 +45,7 @@ window.ALIDADE = {
   ],
 
   resources: [
-    { id: "supports-firs", arch: "academique", status: "chantier", langs: ["fr"],
+    { id: "supports-firs", arch: "academique", status: "chantier", langs: ["en"],
       href: "ressources/supports-firs/index.html",
       title: { fr: "Supports de cours FIRS", en: "FIRS course materials" },
       short: { fr: "Supports FIRS", en: "FIRS materials" },
@@ -53,7 +53,18 @@ window.ALIDADE = {
                en: "Shared template for the FIRS master's course materials: Markdown source, HTML and PDF outputs, core, support and watch markers." },
       audience: { fr: "Master FIRS", en: "FIRS master's students" },
       duration: { fr: "Semestre", en: "Semester" } },
-
+      autonomie : "accompagne",
+      credits: { fr: "Conception : Marc Poupée", en: "Design: Marc Poupée" },
+      liens: [
+        { titre: { fr: "TP 1 — Prise en main de QGIS", en: "Lab 1 — Getting started with QGIS" },
+          href: "ressources/supports-firs/tp1-qgis.html",
+          status: "chantier", duree: { fr: "2 h", en: "2 h" }, type: { fr: "TP", en: "Lab" } },
+        { titre: { fr: "TP 2 — Enquête SIG", en: "Lab 2 — GIS investigation" },
+          href: "ressources/supports-firs/tp2-enquete.html",
+          status: "chantier", duree: { fr: "3 h", en: "3 h" }, type: { fr: "TP", en: "Lab" } },
+        { titre: { fr: "TP 3 — Géotraitements", en: "Lab 3 — Geoprocessing" },
+          status: "chantier", type: { fr: "TP", en: "Lab" } }
+      ] },
       /* ============================================================
 //    { id: "feu-de-saumos", arch: "academique", status: "publie", langs: ["fr", "en"],
 //      href: "ressources/feu-de-saumos/index.html",
@@ -63,7 +74,7 @@ window.ALIDADE = {
 //               en: "A short hands-on introduction to remote sensing: reading a forest fire from space." },
 //      audience: { fr: "Élèves et étudiants en visite", en: "Visiting students" },
 //      duration: { fr: "30 min", en: "30 min" } },
-   ============================================================ */
+
    
     { id: "enquete-sig", arch: "academique", status: "chantier", langs: ["fr"],
       href: "ressources/enquete-sig/index.html",
@@ -73,7 +84,8 @@ window.ALIDADE = {
                en: "A lab run as an investigation: follow forest data through geoprocessing to a final map." },
       audience: { fr: "Master FIRS", en: "FIRS master's students" },
       duration: { fr: "3 h", en: "3 h" } },
-
+   ============================================================ */
+   
     { id: "canopee", arch: "academique", status: "chantier", langs: ["fr"],
       href: "ressources/canopee/index.html",
       title: { fr: "La Canopée des compétences", en: "The Skills Canopy" },
