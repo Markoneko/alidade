@@ -48,7 +48,7 @@ window.ALIDADE = {
     /* ---------- ARCHIPEL ACADÉMIQUE : 4 ensembles ---------- */
 
     { id: "imagerie-teledetection", arch: "academique", status: "publie", langs: ["fr"],
-      href: "ressources/imagerie/IMAGE-intelligence.html",
+      href: "ressources/imagerie/Image-Intelligence.html",
       title: { fr: "Enseignement d'imagerie et de télédétection", en: "Imaging and remote sensing courses" },
       short: { fr: "Imagerie et télédétection", en: "Imaging & remote sensing" },
       desc:  { fr: "Les cours d'imagerie et de télédétection.", en: "Imaging and remote sensing courses." },
