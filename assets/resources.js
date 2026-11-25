@@ -62,7 +62,7 @@ window.ALIDADE = {
           href: "ressources/imagerie/Image-Intelligence.html",
           status: "publie", type: { fr: "Cours", en: "Course" } },
         { titre: { fr: "Image & application", en: "Image & application" },
-          href: "ressources/imagerie/IMAGE-application.html",
+          href: "ressources/imagerie/Image-Application.html",
           status: "chantier", type: { fr: "Cours", en: "Course" } }
       ] },
 
