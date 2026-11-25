@@ -59,11 +59,11 @@ window.ALIDADE = {
       duration: { fr: "Plusieurs séances", en: "Several sessions" },
       liens: [
         { titre: { fr: "Image & intelligence", en: "Image & intelligence" },
-          href: "ressources/imagerie/Image-Intelligence.html",
+          href: "ressources/imagerie/image-Intelligence.html",
           status: "publie", type: { fr: "Cours", en: "Course" } },
         { titre: { fr: "Image & application", en: "Image & application" },
-          href: "ressources/imagerie/Image-Application.html",
-          status: "chantier", type: { fr: "Cours", en: "Course" } }
+          href: "ressources/imagerie/image-Application.html",
+          status: "publie", type: { fr: "Cours", en: "Course" } }
       ] },
 
     { id: "cartographie-sig", court: "sig", arch: "academique", status: "publie", langs: ["en"],
