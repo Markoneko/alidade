@@ -164,13 +164,21 @@ window.ALIDADE = {
       audience: { fr: "Étudiants, curieux", en: "Students, curious minds" },
       duration: { fr: "30 min", en: "30 min" } },
 
-    { id: "vous-etes-le-heros", arch: "ludo", status: "chantier", langs: ["fr"],
-      href: "ressources/vous-etes-le-heros/index.html",
-      title: { fr: "Cours dont vous êtes le héros", en: "Choose-your-own-adventure courses" },
-      short: { fr: "Vous êtes le héros", en: "Your own adventure" },
-      desc:  { fr: "Des cours à embranchements, où chaque choix mène à une autre escale. Premiers récits en préparation.",
-               en: "Branching courses where every choice leads to another port. First stories in preparation." },
-      audience: { fr: "À venir", en: "Coming soon" },
-      duration: { fr: "À venir", en: "Coming soon" } }
+
+    { id: "vous-etes-le-heros", court: "jdr", arch: "ludo", status: "publie", langs: ["en"],
+      href: "ressources/vous-etes-le-heros/IMAGE-AtelierSaumos.html",
+      title: { fr: "Enseignement ludique", en: "Ludic teaching" },
+      short: { fr: "Enseignement ludique", en: "Ludic teaching" },
+      desc:  { fr: "Des compétences transmises par le jeu.", en: "Skills acquired by games." },
+      audience: { fr: "Étudiants", en: "Students" },
+      duration: { fr: "Plusieurs séances", en: "Several sessions" },
+      liens: [
+        { titre: { fr: "Atelier Saumos", en: "Saumos Fire" },
+          href: "ressources/vous-etes-le-heros/IMAGE-AtelierSaumos.html",
+          status: "publie", type: { fr: "Cours pour 3 étudiants", en: "Course for 3 students" } },
+        { titre: { fr: "Odysseus", en: "Odysseus" },
+          href: "https://markoneko.itch.io/ensg-odysseus",
+          status: "publie", type: { fr: "Atelier à 4 joueurs", en: "Practices for 4 players" } },
+
   ]
 };
