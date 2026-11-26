@@ -178,7 +178,7 @@ window.ALIDADE = {
           status: "publie", type: { fr: "Cours pour 3 étudiants", en: "Course for 3 students" } },
         { titre: { fr: "Odysseus", en: "Odysseus" },
           href: "https://markoneko.itch.io/ensg-odysseus",
-          status: "publie", type: { fr: "Atelier à 4 joueurs", en: "Practices for 4 players" } },
-
+          status: "publie", type: { fr: "Atelier à 4 joueurs", en: "Practices for 4 players" } }
+      ] }
   ]
 };
