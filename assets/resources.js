@@ -64,6 +64,10 @@ window.ALIDADE = {
         { titre: { fr: "Image & application", en: "Image & application" },
           href: "ressources/imagerie/image-Application.html",
           status: "publie", type: { fr: "Cours", en: "Course" } }
+        { titre: { fr: "Image Multispectrale", en: "Xspectral Image" },
+          href: "ressources/imagerie/TP-Decouverte-2026-formulaire.pdf",
+          status: "publie", type: { fr: "Cours-TP", en: "Course" } }
+
       ] },
 
     { id: "cartographie-sig", court: "sig", arch: "academique", status: "publie", langs: ["en"],
