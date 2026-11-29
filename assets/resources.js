@@ -67,7 +67,6 @@ window.ALIDADE = {
         { titre: { fr: "Image Multispectrale", en: "Xspectral Image" },
           href: "ressources/imagerie/TP-Decouverte-2026-formulaire.pdf",
           status: "publie", type: { fr: "Cours-TP", en: "Course" } }
-
       ] },
 
     { id: "cartographie-sig", court: "sig", arch: "academique", status: "publie", langs: ["en"],
